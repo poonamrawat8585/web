@@ -1,0 +1,192 @@
+/* --- Contact Page --- */
+.contact-page-content {
+    padding: 80px 0;
+}
+
+.contact-page-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.contact-info-list {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.contact-info-item {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info-item strong {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.contact-details .btn {
+    max-width: 250px; 
+}
+
+.contact-map img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==========================================================================
+   Modal
+   ========================================================================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-overlay.active {
+    visibility: visible;
+    opacity: 1;
+}
+
+.modal {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 4px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.modal-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-black);
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    font-weight: 300;
+    line-height: 1;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.modal-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.modal-form input,
+.modal-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    background-color: #f7f7f7;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+}
+
+.modal-form input:focus,
+.modal-form textarea:focus {
+    outline: 2px solid var(--primary-black);
+}
+
+.modal-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.modal-checkbox input {
+    width: auto;
+    margin-top: 4px;
+}
+
+.modal-checkbox label {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    line-height: 1.5;
+}
+
+.modal-form .btn {
+    width: 100%;
+    text-align: center;
+    padding: 1.25rem;
+}
+
+.modal-content {
+    width: 100%;
+}
+
+#modal-success-content {
+    display: none; 
+    text-align: center;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+}
+
+.success-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: #22c55e;
+}
+
+#modal-success-content h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--primary-black);
+}
+
+#modal-success-content p {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#modal-success-content .btn {
+    width: 100%;
+}
+
+.modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    z-index: 10;
+}
+
+.modal-header {
+    justify-content: center; 
+}

@@ -1,0 +1,391 @@
+/* Global CSS */
+
+/* General Body Styles */
+:root {
+    --text-color: #333;
+    --text-light: #666;
+    --background-light: #f9f9f9;
+    --border-color: #e0e0e0;
+    --primary-black: #222;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-color);
+    background-color: #fff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Reusable Components */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--primary-black);
+}
+
+.section-paragraph {
+    color: var(--text-light);
+    font-size: 1rem;
+    max-width: 600px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.btn {
+    background-color: var(--primary-black);
+    color: #fff;
+    padding: 1rem 3rem;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #000;
+}
+
+/* Page Titles for sub-pages */
+.page-title,
+.page-title-split {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+}
+
+
+/* Header*/
+
+.header {
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 96px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+}
+
+.nav {
+    display: none;
+}
+
+.nav-link {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-light);
+    padding: 0.5rem 0;
+    border-top: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary-black);
+}
+
+.nav-link.active {
+    color: var(--primary-black);
+    border-top-color: var(--primary-black);
+}
+
+.mobile-menu-button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* --- Reusable Pagination --- */
+.pagination {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.pagination span {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.pagination .separator {
+    color: #ccc;
+}
+
+.pagination .nav-button {
+    background-color: transparent;
+    border: 1px solid #ccc;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pagination .nav-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Specific pagination alignment */
+.certificates-page-content .pagination {
+    justify-content: flex-end;
+}
+
+
+
+/* Footer */
+.footer {
+    padding-top: 4rem;
+    background-color: #fff;
+    color: var(--text-color);
+}
+
+.footer.dark-theme {
+    background-color: var(--primary-black);
+    color: #ccc;
+}
+
+.footer.dark-theme h4,
+.footer.dark-theme .logo {
+    color: #fff;
+}
+
+.footer.dark-theme a:hover {
+    color: #fff;
+}
+
+.footer.dark-theme .social-links a {
+    color: #888;
+}
+
+.footer.dark-theme .social-links a:hover {
+    color: #fff;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.footer-heading {
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+}
+
+.footer-links {
+    list-style: none;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.footer-links li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer-links i {
+    margin-top: 5px;
+}
+
+.social-links {
+    margin-top: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    color: var(--text-light);
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-black);
+}
+
+.social-links svg,
+.social-links i {
+    width: 24px;
+    height: 24px;
+}
+
+.footer-bottom {
+    margin-top: 4rem;
+    padding: 2rem 0;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-light);
+    border-top: 1px solid var(--border-color);
+}
+
+.footer.dark-theme .footer-bottom {
+    border-top: 1px solid #444;
+    color: #888;
+}
+
+
+/* Media Queries */
+
+/* Tablet and Small Desktop Styles */
+@media (min-width: 768px) {
+    .mobile-menu-button {
+        display: none;
+    }
+    .nav {
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+    }
+    
+    /* Page Specific Layouts */
+    .project-list-item {
+        flex-direction: row;
+        align-items: center;
+        gap: 0;
+    }
+    .project-image,
+    .project-content {
+        flex-basis: 50%;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .logo-col {
+        grid-column: span 1;
+    }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 992px) {
+    .contact-page-grid {
+        grid-template-columns: 1fr 1.2fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    /* No changes needed here for global styles currently */
+}
+
+/* --- Mobile Menu & Navigation Collapse CSS (Add to style.css) --- */
+
+/* 1. Mobile-specific setup: Stack links and hide by default */
+.nav {
+    /* Base styles for mobile */
+    position: absolute;
+    top: 100%; /* Position it right below the header */
+    left: 0;
+    right: 0;
+    display: none; /* HIDE BY DEFAULT ON MOBILE */
+    flex-direction: column;
+    background-color: #ffffff; /* Use the header's background color */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.nav-link {
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee; /* Separator for menu links */
+}
+
+/* Remove border on the last link for a cleaner look */
+.nav-link:last-child {
+    border-bottom: none;
+}
+
+/* 2. State when the menu is open (Toggled by JavaScript) */
+.nav--open {
+    display: flex; /* SHOW the navigation when this class is added */
+}
+
+/* 3. Mobile Button Visibility */
+.mobile-menu-button {
+    display: block; /* Show the button on small screens */
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    color: #333333; /* Color of the SVG icon */
+}
+
+/* 4. Desktop overrides (Revert to inline display and hide button) */
+@media (min-width: 992px) { /* Adjust this breakpoint as needed */
+    .mobile-menu-button {
+        display: none; /* Hide the button on desktop */
+    }
+    .nav {
+        /* Revert to desktop styles */
+        position: static;
+        display: flex !important; /* Force display flex on desktop */
+        flex-direction: row;
+        background-color: transparent;
+        box-shadow: none;
+        padding: 0;
+    }
+    .nav-link {
+        border-bottom: none;
+    }
+}
+
+

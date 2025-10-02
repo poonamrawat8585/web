@@ -1,0 +1,78 @@
+/* --- Gallery Specific Styles  --- */
+
+/* 1. Gallery Grid Setup: Designed for 10 items (5 columns) */
+.gallery-grid {
+    display: grid;
+    /* 5 columns is suitable for 10 images (2 rows of 5) */
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 20px; 
+    margin-bottom: 50px;
+}
+
+/* 2. Gallery Item Visibility Control */
+.gallery-item {
+    overflow: hidden;
+    position: relative;
+    /* IMPORTANT: Hidden by default, controlled by JavaScript */
+    display: none; 
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%; 
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Caption Style */
+.gallery-item.with-caption .caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* 3. Pagination Styling */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.pagination .nav-button {
+    background: none;
+    border: 1px solid #333;
+    color: #333;
+    cursor: pointer;
+    padding: 5px 15px;
+    font-size: 24px;
+    line-height: 1;
+    transition: opacity 0.3s, background-color 0.3s;
+}
+
+.pagination .nav-button:not([disabled]):hover {
+    background-color: #eee;
+}
+
+.pagination .nav-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    .gallery-grid {
+        /* Reduces to 2 columns on tablets/mobile */
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 15px;
+    }
+}

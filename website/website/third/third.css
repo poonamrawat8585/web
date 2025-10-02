@@ -1,0 +1,154 @@
+/* --- Projects Page Styles  --- */
+
+.projects-page-content .container {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.page-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #333;
+    text-align: center;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+/* Projects List Setup: 1 column for vertical stacking (3 projects visible per slide) */
+.projects-list {
+    display: grid;
+    /* Forces the visible items to stack vertically */
+    grid-template-columns: 1fr; 
+    gap: 40px; 
+    margin-bottom: 40px;
+}
+
+/* Project Item Styling: Uses Flexbox for horizontal arrangement (Image side-by-side with Content) */
+.project-list-item {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.3s;
+    
+    /* Initially hidden, but when visible, it uses Flexbox to place image/text horizontally */
+    display: none; 
+    display: flex; /* This is the key for the horizontal (image-left, text-right) layout */
+    align-items: center; 
+}
+
+.project-list-item:hover {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-image {
+    /* Image takes about a third of the card width (Left Side) */
+    flex: 0 0 35%; 
+    max-width: 35%; 
+    height: 250px; 
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.project-list-item:hover .project-image img {
+    transform: scale(1.05);
+}
+
+.project-content {
+    /* Content takes the remaining space (Right Side) */
+    flex: 1;
+    padding: 20px 30px;
+}
+
+.project-content h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.project-content p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    display: block; 
+    overflow: visible;
+}
+
+.project-link {
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+    padding-top: 10px;
+    transition: color 0.3s;
+}
+
+.project-link:hover {
+    color: #007bff;
+}
+
+/* ------------------------------------------- */
+
+/* Pagination Styling (Standard) */
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.pagination .nav-button {
+    background: none;
+    border: 1px solid #333;
+    color: #333;
+    cursor: pointer;
+    padding: 5px 15px;
+    font-size: 24px;
+    line-height: 1;
+    transition: opacity 0.3s, background-color 0.3s;
+}
+
+.pagination .nav-button:not([disabled]):hover {
+    background-color: #eee;
+}
+
+.pagination .nav-button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* ------------------------------------------- */
+
+/* Media Query for responsiveness: Stacks content vertically on smaller screens */
+@media (max-width: 768px) {
+    .project-list-item {
+        /* When screen is smaller, stack the image and content vertically */
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .project-image {
+        /* Image takes full width at the top */
+        flex: 0 0 auto;
+        max-width: 100%;
+        width: 100%;
+        height: 200px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+}

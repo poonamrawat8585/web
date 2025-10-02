@@ -1,0 +1,367 @@
+/* --- Styles for the Home Page  --- */
+
+/* Hero Section */
+.hero-section {
+    padding: 4rem 0;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    line-height: 1.2;
+}
+
+.hero-controls {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.hero-arrow {
+    width: 48px;
+    height: 48px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hero-arrow:hover {
+    background-color: var(--background-light);
+}
+
+.hero-pagination {
+    margin-top: 3rem;
+    color: var(--text-light);
+}
+
+.hero-pagination .current-page {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.hero-image-wrapper {
+    width: 100%;
+    max-width: 500px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #d1d5db;
+}
+
+.dot.active {
+    background-color: var(--primary-black);
+}
+
+/* About Section */
+.about-section {
+    background-color: var(--background-light);
+    padding: 4rem 0;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+}
+
+.about-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    width: 100%;
+    max-width: 500px;
+}
+
+.gallery-img-large {
+    grid-row: span 2;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-img-small {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Tasks Section */
+.tasks-section {
+    padding: 4rem 0;
+}
+
+.tasks-container {
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.task-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.task-number {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #f3f4f6;
+    line-height: 1;
+}
+
+.task-item p {
+    margin-top: 0.5rem;
+    color: var(--text-light);
+}
+
+/* Projects Section (Homepage Grid) */
+.projects-section {
+    padding: 4rem 0;
+}
+
+.projects-grid {
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-title-box {
+    border: 4px solid white;
+    padding: 2rem;
+    text-align: center;
+}
+
+.project-title {
+    color: white;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Contact Section (Homepage Form) */
+.contact-section {
+    padding: 4rem 0;
+    background-color: var(--background-light);
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.contact-form {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem;
+    background-color: #fff;
+    border: none;
+    border-bottom: 2px solid var(--border-color);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--primary-black);
+}
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+.form-checkbox label {
+    font-size: 0.875rem;
+    color: var(--text-light);
+}
+
+.contact-image-wrapper {
+    max-width: 500px;
+    width: 100%;
+}
+
+
+/* --- Media Queries for Homepage Sections --- */
+
+@media (min-width: 768px) {
+    .hero-container {
+        flex-direction: row;
+        text-align: left;
+    }
+    .hero-content {
+        width: 50%;
+        text-align: left;
+    }
+    .hero-controls, .hero-pagination {
+        justify-content: flex-start;
+    }
+    .hero-image-wrapper {
+        width: 50%;
+    }
+    .about-container {
+        flex-direction: row;
+        gap: 4rem;
+    }
+    .about-gallery, .about-content {
+        width: 50%;
+    }
+    .tasks-container {
+        flex-direction: row;
+        gap: 2rem;
+    }
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .contact-container {
+        flex-direction: row;
+        align-items: center;
+        gap: 4rem;
+    }
+    .contact-form-wrapper, .contact-image-wrapper {
+        width: 50%;
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .project-card.large {
+        grid-column: span 2;
+    }
+}
+
+/* --- Mobile Menu & Navigation Collapse CSS --- */
+
+/* Assuming a mobile-first approach, or adding these rules 
+  within a media query for smaller screens if it's desktop-first.
+  For simplicity, these are outside a media query, 
+  but you might need to adjust based on your existing CSS.
+  A common breakpoint for mobile is around 768px or 992px. 
+*/
+
+.mobile-menu-button {
+    /* Show the button on small screens */
+    display: block; 
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    /* Optional: style the SVG icon */
+    color: #333333; 
+}
+
+.nav {
+    /* Base styles for mobile */
+    position: absolute;
+    top: 100%; /* Position it right below the header */
+    left: 0;
+    right: 0;
+    display: none; /* Hidden by default */
+    flex-direction: column;
+    background-color: #ffffff; /* Or your header background color */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.nav-link {
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee; /* Separator for menu links */
+}
+
+/* State when the menu is open */
+.nav--open {
+    display: flex; /* Show the navigation when the class is added by JS */
+}
+
+/* Media query to revert to desktop layout */
+@media (min-width: 992px) { /* Adjust this breakpoint to match your design */
+    .mobile-menu-button {
+        display: none; /* Hide the button on desktop */
+    }
+    .nav {
+        /* Revert to desktop styles */
+        position: static;
+        display: flex; /* Show the navigation */
+        flex-direction: row;
+        background-color: transparent;
+        box-shadow: none;
+        padding: 0;
+    }
+    .nav-link {
+        border-bottom: none;
+    }
+}
